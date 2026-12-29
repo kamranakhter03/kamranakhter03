@@ -1,5 +1,5 @@
-<h1 align="center">Hey👋, I'm Mohammad Kamran Akhter</h1>
-<h3 align="center">Aspiring Data Analyst | Data Science Enthusiast 📈</h3>
+<h1 align="center">Hey👋, I'm Er. Kamran Akhter</h1>
+<h3 align="center">Data Analyst | Data Science 📈</h3>
 
 > Welcome to my GitHub! 👨‍💻  
 > I'm passionate about turning raw data into meaningful insights, building interactive dashboards, and solving real-world business problems.
